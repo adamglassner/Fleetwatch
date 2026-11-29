@@ -7,8 +7,8 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Fleetwatch.Client</RootNamespace>
-    <AssemblyName>Fleetwatch</AssemblyName>
-    <Version>0.2.0</Version>
+    <AssemblyName>FleetHawk</AssemblyName>
+    <Version>0.2.1</Version>
     <ApplicationIcon>assets\fleetwatch.ico</ApplicationIcon>
 
     <!-- Self-contained so a PC needs no .NET install. WPF keeps a few native

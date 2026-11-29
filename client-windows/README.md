@@ -1,10 +1,10 @@
-# Fleetwatch client (Windows)
+# FleetHawk client (Windows)
 
 The desktop app a person installs on their own PC — the **client/shell**. This
 is what the Bytehawk launcher installs: a normal per-user WPF app (no admin, no
 service), so it drops in and launches cleanly like the other Bytehawk apps.
 
-It's an early shell right now: it opens, shows the Fleetwatch branding and the
+It's an early shell right now: it opens, shows the FleetHawk branding and the
 sections that are coming, and nothing more. Features land here over time.
 
 > Not to be confused with [`../agent-windows`](../agent-windows), the background
@@ -24,5 +24,5 @@ dotnet publish -c Release -o publish
 ```
 
 CI publishes this self-contained (win-x64) and zips it as
-`Fleetwatch-<version>-win-x64.zip`, attached to each release — that's the asset
+`FleetHawk-<version>-win-x64.zip`, attached to each release — that's the asset
 the launcher downloads.
