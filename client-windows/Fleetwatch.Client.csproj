@@ -7,8 +7,11 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>Fleetwatch.Client</RootNamespace>
-    <AssemblyName>FleetHawk</AssemblyName>
-    <Version>0.2.1</Version>
+    <!-- Exe stays "Fleetwatch.exe" (internal) so already-deployed launchers,
+         whose catalog looks for Fleetwatch.exe, keep working. The product's
+         display name is FleetHawk (window title, launcher tile). -->
+    <AssemblyName>Fleetwatch</AssemblyName>
+    <Version>0.2.2</Version>
     <ApplicationIcon>assets\fleetwatch.ico</ApplicationIcon>
 
     <!-- Self-contained so a PC needs no .NET install. WPF keeps a few native

@@ -24,5 +24,5 @@ dotnet publish -c Release -o publish
 ```
 
 CI publishes this self-contained (win-x64) and zips it as
-`FleetHawk-<version>-win-x64.zip`, attached to each release — that's the asset
+`Fleetwatch-<version>-win-x64.zip`, attached to each release — that's the asset
 the launcher downloads.
