@@ -4,8 +4,13 @@ The desktop app a person installs on their own PC — the **client/shell**. This
 is what the Bytehawk launcher installs: a normal per-user WPF app (no admin, no
 service), so it drops in and launches cleanly like the other Bytehawk apps.
 
-It's an early shell right now: it opens, shows the FleetHawk branding and the
-sections that are coming, and nothing more. Features land here over time.
+It uses the **HawkLine** interface (the shared Bytehawk sidebar look, with a
+light/dark theme) and includes a working **device asset tracker**: add
+desktops, laptops, printers, TVs, game consoles, phones, tablets, networking
+gear and other peripherals, each with make, model, serial number, specs, owner,
+location and notes. Search, filter by kind, edit, delete and export to CSV. The
+list is stored locally at `%APPDATA%\BytehawkStudio\FleetHawk\devices.json`.
+Remote updates and help requests are still shells marked "coming soon."
 
 > Not to be confused with [`../agent-windows`](../agent-windows), the background
 > **service** that runs on each managed computer, or [`../server`](../server),

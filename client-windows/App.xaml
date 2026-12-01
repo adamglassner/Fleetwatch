@@ -3,21 +3,12 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              StartupUri="MainWindow.xaml">
   <Application.Resources>
-    <!-- Palette -->
-    <Color x:Key="TealColor">#FF0E6B66</Color>
-    <SolidColorBrush x:Key="Teal" Color="#FF0E6B66" />
-    <SolidColorBrush x:Key="TealDeep" Color="#FF0A4F4B" />
-    <SolidColorBrush x:Key="Ink" Color="#FF15181E" />
-    <SolidColorBrush x:Key="Muted" Color="#FF4B5260" />
-    <SolidColorBrush x:Key="Hair" Color="#FFDCDFE4" />
-    <SolidColorBrush x:Key="Canvas" Color="#FFF3F4F6" />
-
-    <Style x:Key="Card" TargetType="Border">
-      <Setter Property="Background" Value="White" />
-      <Setter Property="BorderBrush" Value="{StaticResource Hair}" />
-      <Setter Property="BorderThickness" Value="1" />
-      <Setter Property="CornerRadius" Value="12" />
-      <Setter Property="Padding" Value="20" />
-    </Style>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <!-- Index 0 is swapped at runtime between Light.xaml and Dark.xaml -->
+        <ResourceDictionary Source="Themes/Light.xaml" />
+        <ResourceDictionary Source="Themes/Controls.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+    </ResourceDictionary>
   </Application.Resources>
 </Application>

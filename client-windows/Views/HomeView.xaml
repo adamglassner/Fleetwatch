@@ -1,0 +1,63 @@
+<UserControl x:Class="Fleetwatch.Client.Views.HomeView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <StackPanel>
+    <!-- Title -->
+    <DockPanel Margin="0,0,0,20">
+      <Border Width="56" Height="56" CornerRadius="16" Margin="0,0,14,0" Background="{DynamicResource Brush.AccentSoft}">
+        <TextBlock Text="&#xE80F;" Style="{StaticResource Icon}" FontSize="24" HorizontalAlignment="Center"
+                   Foreground="{DynamicResource Brush.Accent}" />
+      </Border>
+      <StackPanel VerticalAlignment="Center">
+        <TextBlock Text="Welcome to FleetHawk" Style="{StaticResource PageTitle}" />
+        <TextBlock Text="Look after the computers and devices you and your family rely on — from one place."
+                   Style="{StaticResource Muted}" Margin="0,4,0,0" />
+      </StackPanel>
+    </DockPanel>
+
+    <!-- Hero -->
+    <Border CornerRadius="18" Padding="26,22" Margin="0,0,0,18" Background="{DynamicResource Brush.Hero}">
+      <DockPanel>
+        <Button DockPanel.Dock="Right" VerticalAlignment="Center" Style="{StaticResource PrimaryButton}"
+                Click="GoDevices_Click">
+          <StackPanel Orientation="Horizontal">
+            <TextBlock Text="&#xE772;" Style="{StaticResource Icon}" Margin="0,0,6,0" />
+            <TextBlock Text="Open Devices" />
+          </StackPanel>
+        </Button>
+        <StackPanel VerticalAlignment="Center">
+          <TextBlock Text="Start with your devices" FontFamily="{StaticResource DisplayFont}" FontSize="21"
+                     FontWeight="Bold" Foreground="{DynamicResource Brush.HeroText}" />
+          <TextBlock Text="Keep a tidy inventory — models, serial numbers and specs — for every computer, phone, TV and more."
+                     Foreground="{DynamicResource Brush.HeroMuted}" Margin="0,5,0,0" TextWrapping="Wrap" MaxWidth="720"
+                     HorizontalAlignment="Left" />
+        </StackPanel>
+      </DockPanel>
+    </Border>
+
+    <TextBlock Text="WHAT'S HERE" Style="{StaticResource SectionLabel}" Margin="2,6,0,8" />
+    <UniformGrid Columns="3" Margin="0,0,-14,0">
+      <Border Style="{StaticResource Card}" Margin="0,0,14,0">
+        <StackPanel>
+          <TextBlock Text="Devices" Style="{StaticResource CardTitle}" />
+          <TextBlock Text="A simple asset tracker: add desktops, laptops, printers, TVs, consoles, phones, tablets, networking gear and accessories — each with make, model, serial number and specs."
+                     Style="{StaticResource Muted}" Margin="0,6,0,0" TextWrapping="Wrap" />
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource Card}" Margin="0,0,14,0">
+        <StackPanel>
+          <TextBlock Text="Updates" Style="{StaticResource CardTitle}" />
+          <TextBlock Text="Keep the computers you look after up to date remotely. Coming soon."
+                     Style="{StaticResource Muted}" Margin="0,6,0,0" TextWrapping="Wrap" />
+        </StackPanel>
+      </Border>
+      <Border Style="{StaticResource Card}" Margin="0,0,14,0">
+        <StackPanel>
+          <TextBlock Text="Help requests" Style="{StaticResource CardTitle}" />
+          <TextBlock Text="Family can send a request and you connect to help. Coming soon."
+                     Style="{StaticResource Muted}" Margin="0,6,0,0" TextWrapping="Wrap" />
+        </StackPanel>
+      </Border>
+    </UniformGrid>
+  </StackPanel>
+</UserControl>

@@ -1,0 +1,29 @@
+<UserControl x:Class="Fleetwatch.Client.Views.ComingSoonView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <StackPanel>
+    <DockPanel Margin="0,0,0,20">
+      <Border Width="56" Height="56" CornerRadius="16" Margin="0,0,14,0" Background="{DynamicResource Brush.AccentSoft}">
+        <TextBlock Text="&#xE823;" Style="{StaticResource Icon}" FontSize="24" HorizontalAlignment="Center"
+                   Foreground="{DynamicResource Brush.Accent}" />
+      </Border>
+      <StackPanel VerticalAlignment="Center">
+        <TextBlock x:Name="TitleText" Style="{StaticResource PageTitle}" />
+        <TextBlock x:Name="TaglineText" Style="{StaticResource Muted}" Margin="0,4,0,0" />
+      </StackPanel>
+    </DockPanel>
+
+    <Border Style="{StaticResource Card}" Padding="36" HorizontalAlignment="Left" MinWidth="520">
+      <StackPanel>
+        <Border Width="44" Height="44" CornerRadius="12" HorizontalAlignment="Left"
+                Background="{DynamicResource Brush.SurfaceAlt}" Margin="0,0,0,14">
+          <TextBlock Text="&#xE823;" Style="{StaticResource Icon}" FontSize="20" HorizontalAlignment="Center"
+                     Foreground="{DynamicResource Brush.TextMuted}" />
+        </Border>
+        <TextBlock Text="Coming soon" Style="{StaticResource CardTitle}" />
+        <TextBlock Text="This part of FleetHawk isn't built yet. For now, head to Devices to track your hardware."
+                   Style="{StaticResource Muted}" Margin="0,6,0,0" TextWrapping="Wrap" MaxWidth="440" HorizontalAlignment="Left" />
+      </StackPanel>
+    </Border>
+  </StackPanel>
+</UserControl>

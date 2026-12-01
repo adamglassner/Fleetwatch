@@ -1,0 +1,110 @@
+<Window x:Class="Fleetwatch.Client.Views.DeviceDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Device"
+        Width="580" Height="760"
+        WindowStyle="None" ResizeMode="NoResize" ShowInTaskbar="False"
+        WindowStartupLocation="CenterOwner"
+        Background="Transparent" AllowsTransparency="True"
+        Foreground="{DynamicResource Brush.Text}"
+        FontFamily="Segoe UI" FontSize="13.5"
+        TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
+  <Border Background="{DynamicResource Brush.Surface}" CornerRadius="16" BorderBrush="{DynamicResource Brush.Border}"
+          BorderThickness="1">
+    <Border.Effect>
+      <DropShadowEffect BlurRadius="28" ShadowDepth="6" Opacity="0.28" />
+    </Border.Effect>
+    <Grid>
+      <Grid.RowDefinitions>
+        <RowDefinition Height="Auto" />
+        <RowDefinition Height="*" />
+        <RowDefinition Height="Auto" />
+      </Grid.RowDefinitions>
+
+      <!-- Header -->
+      <Border Grid.Row="0" Background="{DynamicResource Brush.Hero}" CornerRadius="16,16,0,0"
+              Padding="22,16" MouseLeftButtonDown="Header_Drag">
+        <DockPanel>
+          <Button DockPanel.Dock="Right" Style="{StaticResource IconButton}" Click="Cancel_Click" ToolTip="Close">
+            <TextBlock Text="&#xE711;" Style="{StaticResource Icon}" FontSize="15" Foreground="{DynamicResource Brush.HeroText}" />
+          </Button>
+          <StackPanel>
+            <TextBlock x:Name="TitleText" Text="Add device" FontFamily="{StaticResource DisplayFont}"
+                       FontSize="19" FontWeight="Bold" Foreground="{DynamicResource Brush.HeroText}" />
+            <TextBlock Text="Models, serial numbers and specs — whatever you want to remember."
+                       Foreground="{DynamicResource Brush.HeroMuted}" FontSize="12.5" Margin="0,2,0,0" />
+          </StackPanel>
+        </DockPanel>
+      </Border>
+
+      <!-- Body -->
+      <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto" Padding="22,20,22,8">
+        <StackPanel>
+          <TextBlock Text="KIND OF DEVICE" Style="{StaticResource SectionLabel}" />
+          <ComboBox x:Name="CategoryCombo" Margin="0,0,0,16" />
+
+          <TextBlock Text="NAME" Style="{StaticResource SectionLabel}" />
+          <TextBox x:Name="NameBox" Margin="0,0,0,16" />
+
+          <Grid Margin="0,0,0,16">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="14" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0">
+              <TextBlock Text="MAKE / BRAND" Style="{StaticResource SectionLabel}" />
+              <TextBox x:Name="MakeBox" />
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <TextBlock Text="MODEL" Style="{StaticResource SectionLabel}" />
+              <TextBox x:Name="ModelBox" />
+            </StackPanel>
+          </Grid>
+
+          <TextBlock Text="SERIAL NUMBER" Style="{StaticResource SectionLabel}" />
+          <TextBox x:Name="SerialBox" Margin="0,0,0,16" />
+
+          <TextBlock Text="SPECS" Style="{StaticResource SectionLabel}" />
+          <TextBox x:Name="SpecsBox" Margin="0,0,0,16" AcceptsReturn="True" TextWrapping="Wrap"
+                   Height="64" VerticalScrollBarVisibility="Auto" VerticalContentAlignment="Top" />
+
+          <Grid Margin="0,0,0,16">
+            <Grid.ColumnDefinitions>
+              <ColumnDefinition Width="*" />
+              <ColumnDefinition Width="14" />
+              <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <StackPanel Grid.Column="0">
+              <TextBlock Text="OWNER" Style="{StaticResource SectionLabel}" />
+              <TextBox x:Name="OwnerBox" />
+            </StackPanel>
+            <StackPanel Grid.Column="2">
+              <TextBlock Text="LOCATION" Style="{StaticResource SectionLabel}" />
+              <TextBox x:Name="LocationBox" />
+            </StackPanel>
+          </Grid>
+
+          <TextBlock Text="PURCHASE DATE" Style="{StaticResource SectionLabel}" />
+          <DatePicker x:Name="PurchasePicker" Margin="0,0,0,16" />
+
+          <TextBlock Text="NOTES" Style="{StaticResource SectionLabel}" />
+          <TextBox x:Name="NotesBox" Margin="0,0,0,4" AcceptsReturn="True" TextWrapping="Wrap"
+                   Height="64" VerticalScrollBarVisibility="Auto" VerticalContentAlignment="Top" />
+        </StackPanel>
+      </ScrollViewer>
+
+      <!-- Footer -->
+      <Border Grid.Row="2" BorderBrush="{DynamicResource Brush.Border}" BorderThickness="0,1,0,0" Padding="22,14">
+        <DockPanel>
+          <TextBlock x:Name="ErrorText" VerticalAlignment="Center" Foreground="{DynamicResource Brush.Danger}"
+                     FontSize="12.5" Visibility="Collapsed" />
+          <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+            <Button Style="{StaticResource GhostButton}" Content="Cancel" Click="Cancel_Click" Margin="0,0,8,0" />
+            <Button Style="{StaticResource PrimaryButton}" Content="Save device" Click="Save_Click" />
+          </StackPanel>
+        </DockPanel>
+      </Border>
+    </Grid>
+  </Border>
+</Window>

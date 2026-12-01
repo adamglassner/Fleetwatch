@@ -11,7 +11,7 @@
          whose catalog looks for Fleetwatch.exe, keep working. The product's
          display name is FleetHawk (window title, launcher tile). -->
     <AssemblyName>Fleetwatch</AssemblyName>
-    <Version>0.2.2</Version>
+    <Version>0.3.0</Version>
     <ApplicationIcon>assets\fleetwatch.ico</ApplicationIcon>
 
     <!-- Self-contained so a PC needs no .NET install. WPF keeps a few native
